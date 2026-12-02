@@ -1,0 +1,10 @@
+ambient_db_spl,detector,range_m_at_pd_0p9
+40,energy,121
+40,comb,88
+40,mlp_int8,122
+50,energy,39
+50,comb,33
+50,mlp_int8,38
+60,energy,12
+60,comb,<10
+60,mlp_int8,10

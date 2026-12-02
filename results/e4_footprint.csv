@@ -1,0 +1,3 @@
+target,flash_bytes,ram_bytes,helper_symbols,macs_per_inference,weights_int8_bytes,bias_int32_bytes
+Cortex-M33,936,32,,352,352,112
+Cortex-M0+,872,32,__aeabi_lasr __aeabi_llsl __aeabi_lmul,352,352,112

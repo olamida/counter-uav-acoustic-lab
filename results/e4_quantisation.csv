@@ -1,0 +1,3 @@
+model,accuracy,recall_background,recall_vehicle,recall_bird,recall_drone
+float32,0.91275,0.941,0.866,0.997,0.847
+int8,0.913,0.937,0.87,0.998,0.847
