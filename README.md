@@ -45,7 +45,7 @@ Zephyr or FreeRTOS for the frame loop, GNU Radio or MATLAB for richer signal mod
 3. **Range for Pd = 0.9 (assumed 80 dB SPL at 1 m)** at 50 dB SPL ambient: energy 39 m, int8 MLP 38 m, comb 33 m; at 40 dB: 121, 122, 88 m; at 60 dB: 12, 10, below 10 m (`e2_detection_range.csv`). Ambient noise moves the range by an order of magnitude.
 4. **int8 costs nothing measurable here:** 4-class accuracy 0.9128 float vs 0.9130 int8; drone recall 0.847 in both (`e4_quantisation.csv`).
    The C implementation matched the NumPy integer reference on all 1000 frames checked (`e4_bitexact.csv`).
-5. **Footprint:** 352 MACs per frame; Cortex-M33 936 B flash, 32 B RAM; Cortex-M0+ 872 B with three 64-bit helper calls (`e4_footprint.csv`).
+5. **Footprint:** 352 MACs per frame; Cortex-M33 936 B flash, 32 B RAM; Cortex-M0+ 872 B with three 64-bit helper calls (`e4_footprint.csv`). Byte counts depend on the clang version; a different build can shift them by a few bytes.
 6. **Bearing** (4 microphones, r = 0.1 m): median error 4.3 deg at 0 dB SNR and 1.5 deg at 10 dB (`e5_bearing.csv`). A bigger aperture gives a better median (r = 0.4 m: 0.5 deg at 10 dB)
    **but heavy tails**: its RMS error stays at 41.9 deg because of ambiguous correlation peaks. Report medians and tails together.
 
